@@ -199,7 +199,7 @@ La Matronne Sanguinaire est la première vampire de l'histoire, ancienne prêtre
 ---
 
 Réalisée par Iridia Tildee, Anciennement Première Érudite Impériale, sous le sceau de la Loge Arcanique Impériale. \
-Tous droits réservés. \
+Tous droits réservés. 
 
 <img width="437" height="571" alt="image" src="https://github.com/user-attachments/assets/3ddb494b-27f5-4f6e-843a-4d1c170d36f5" />
 
