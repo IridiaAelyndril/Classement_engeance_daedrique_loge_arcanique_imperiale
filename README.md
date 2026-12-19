@@ -1,2 +1,38 @@
-# Classement_engeance_daedrique_loge_arcanique_imperiale
-Classement des Engeances Daedriques instaurée par la Loge Arcanique Impériale, écrit par l'ex Première Érudite du Conclave de la Loge Arcanique Impériale
+<img width="496" height="103" alt="image" src="https://github.com/user-attachments/assets/6f84674b-9f62-4c19-a887-544287aa1422" /># Classement des Engeances Daedriques par la Loge Arcanique Impériale
+---
+> Entendu que le présent classement fait office de guide afin de mieux connaître, appréhender et se prémunir contre les engeances Daedriques.
+> Entendu que le premier réflexe de tout mortel normalement constitué d'un corps et d'un esprit en état de fonctionnement est **la fuite**.
+> Entendu que le présent guide permet la compréhension du dît classement :
+> 
+> Dénomination : Appelation commune à utiliser.
+> Classement : Niveau de puissance observé
+> Domaine : Domaine d'Oblivion d'origine des capacités ou de l'engance estimée
+> Niveau de Risque : Agressivité vis-à-vis du Plan Mortel et des races y habitant, risque d'attaque.
+---
+|**Dénomination**|**Classement**|**Domaine**|**Niveau de Risque**|
+|Prince de la Domination|Prince|Havreglace|Risque absolue|
+|Prince de la Destruction|Prince|Terres-Mortes|Risque absolue|
+|Prince de la Folie|Prince|Îles Trémensides|Risque absolue|
+|Prince du Crépuscule|Prince|Ombre de Lunes|Risque moyen|
+|Prince des Complots|Prince|Part d'Attribution|Risque absolue|
+|Prince des Contrats|Prince|Champs du Regret|Risque absolue|
+|Prince des Savoirs Interdits|Prince|Apocrypha|Risque absolue|
+|Prince de la Chasse|Prince|Terrains de Chasse|Risque absolue|
+|Prince des Parias|Prince|Fossendre|Risque majeur|
+|Prince des Meurtres|Prince|La Toile|Risque absolue|
+|Prince de la Putréfaction|Prince|Vide Échoué|Risque absolue|
+|Prince de la Nuit|Prince|Crépuscule Éternel|Risque absolue|
+|Prince de la Pestilence|Prince|Le Puit|Risque absolue|
+|Prince de la Débauche|Prince|Royaume de la Débauche|Risque absolue|
+|Prince des Cauchemars|Prince|Le Bourbier|Risque absolue|
+|Prince de la Folie|Prince|Îles Trémensides|Risque absolue|
+|Prince de la Lumière|Prince|Chambres Colorés|Risque moyen|
+---
+|Maître Vampire|Absolument Dangereux|Havreglace|Risque absolu|
+|Lycan Spectral|Absolument Dangereux|Terrains de Chasse|Risque absolu|
+|Seigneur Vampire|Hautement Dangereux|Havreglace|Risque absolu|
+|Poule Daedrique|Hautement Dangereux|Îles Trémensides|Risque moyen|
+|Lycan|Très Dangereux|Terrains de Chasse|Risque absolu|
+|Vampire|Très Dangereux|Havreglace|Risque absolu|
+|Galopin|Dangereux|Multiples domaines|Risque majeur|
+|Atronach|Dangereux|Multiples domaines|Risque majeur|
