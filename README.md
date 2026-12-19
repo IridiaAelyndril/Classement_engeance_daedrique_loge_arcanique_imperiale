@@ -1,7 +1,7 @@
 # Classement des Engeances Daedriques par la Loge Arcanique Impériale
 ---
 > Entendu que le présent classement fait office de guide afin de mieux connaître, appréhender et se prémunir contre les engeances Daedriques.
-> Entendu que le premier réflexe de tout mortel normalement constitué d'un corps et d'un esprit en état de fonctionnement est **la fuite**.
+> Entendu que le premier réflexe de tout mortel normalement constitué d'un corps et d'un esprit en état de fonctionnement est **la fuite**. \
 > Entendu que le présent guide permet la compréhension du dît classement :
 > 
 > Dénomination : Appelation commune à utiliser.\
