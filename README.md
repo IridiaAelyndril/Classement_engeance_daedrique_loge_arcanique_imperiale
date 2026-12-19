@@ -28,9 +28,9 @@
 |Prince des Cauchemars|Prince|Le Bourbier|Risque absolue|
 |Prince de la Folie|Prince|Îles Trémensides|Risque absolue|
 |Prince de la Lumière|Prince|Chambres Colorés|Risque moyen|
-|Maître Vampire|Absolument Dangereux|Havreglace|Risque absolu|
+|Seigneur Vampire|Absolument|Havreglace|Risque absolu|
 |Lycan Spectral|Absolument Dangereux|Terrains de Chasse|Risque absolu|
-|Seigneur Vampire|Hautement Dangereux|Havreglace|Risque absolu|
+|Maître Vampire|Hautement Dangereux|Havreglace|Risque absolu|
 |Poule Daedrique|Hautement Dangereux|Îles Trémensides|Risque moyen|
 |Lycan|Très Dangereux|Terrains de Chasse|Risque absolu|
 |Vampire|Très Dangereux|Havreglace|Risque absolu|
