@@ -30,7 +30,7 @@
 |[Prince de la Débauche](#sanghin)|Prince|Royaume de la Débauche|Risque absolue|
 |[Prince des Cauchemars](#vaermina)|Prince|Le Bourbier|Risque absolue|
 |[Prince de la Lumière](#meridia)|Prince|Chambres Colorés|Risque moyen|
-|Seigneur Vampire|Absolument|Havreglace|Risque absolu|
+|Seigneur Vampire|Absolument Dangereux|Havreglace|Risque absolu|
 |Lycan Spectral|Absolument Dangereux|Terrains de Chasse|Risque absolu|
 |Maître Vampire|Hautement Dangereux|Havreglace|Risque absolu|
 |Poule Daedrique|Hautement Dangereux|Îles Trémensides|Risque moyen|
@@ -40,7 +40,9 @@
 |Atronach|Dangereux|Multiples domaines|Risque majeur|
 
 ## Notes et observations
-
+### Les Princes Daedras
+> Entendu que les Princes Daedras sont les enfants du sang versés de Padomai, ceux qui refusèrent Nirn, créèrent Oblivion par jalousie, et sont capables de créer des engeances Daedriques. Ainsi sont définis ceux qu'on appelle les Princes. \
+>  
 <a id="molag-bal"></a>
 - **Prince de la Domination** : \
 Représente : Asservissement, Domination et Tyrannie. \
