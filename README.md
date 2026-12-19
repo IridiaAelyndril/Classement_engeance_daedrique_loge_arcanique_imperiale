@@ -30,19 +30,19 @@
 |[Prince de la Débauche](#sanghin)|Prince|Royaume de la Débauche|Risque absolue|
 |[Prince des Cauchemars](#vaermina)|Prince|Le Bourbier|Risque absolue|
 |[Prince de la Lumière](#meridia)|Prince|Chambres Colorés|Risque moyen|
-|Seigneur Vampire|Absolument Dangereux|Havreglace|Risque absolu|
-|Lycan Spectral|Absolument Dangereux|Terrains de Chasse|Risque absolu|
-|Maître Vampire|Hautement Dangereux|Havreglace|Risque absolu|
-|Poule Daedrique|Hautement Dangereux|Îles Trémensides|Risque moyen|
-|Lycan|Très Dangereux|Terrains de Chasse|Risque absolu|
-|Vampire|Très Dangereux|Havreglace|Risque absolu|
+|[Seigneur Vampire](#seigneur-vampire)|Absolument Dangereux|Havreglace|Risque absolu|
+|[Lycan Spectral](#lycan-spectral)|Absolument Dangereux|Terrains de Chasse|Risque absolu|
+|[Maître Vampire](#maitre-vampire)|Hautement Dangereux|Havreglace|Risque absolu|
+|[Poule Daedrique](#poule)|Hautement Dangereux|Îles Trémensides|Risque moyen|
+|[Lycan](#lycan)|Très Dangereux|Terrains de Chasse|Risque absolu|
+|[Vampire](#vampire)|Très Dangereux|Havreglace|Risque absolu|
 |Galopin|Dangereux|Multiples domaines|Risque majeur|
 |Atronach|Dangereux|Multiples domaines|Risque majeur|
 
 ## Notes et observations
 ### Les Princes Daedras
 > Entendu que les Princes Daedras sont les enfants du sang versés de Padomai, ceux qui refusèrent Nirn, créèrent Oblivion par jalousie, et sont capables de créer des engeances Daedriques. Ainsi sont définis ceux qu'on appelle les Princes. \
->  
+
 <a id="molag-bal"></a>
 - **Prince de la Domination** : \
 Représente : Asservissement, Domination et Tyrannie. \
@@ -159,3 +159,39 @@ Culte : Offrande de cristaux, perles, lait, fleurs blanches. \
 Vitalité, croissance, clareté. \
 Inspire vigueur, croissance, santé à ses vassaux.
 Tout comme le Prince du Crépuscule, il est considéré par la populace comme étant moins malfaisant que les autres Princes. Feu le Jarl Lucius Haldor fût un des Disciples de la Lumière.
+
+---
+### Les Engeances Daedriques
+> Entendu que les Engeances Daedriques sont les êtres créés par les Princes ou les mortels corrompues par les dits Princes. Ainsi sont définis ceux qu'on appelle Engeances Daedriques.
+
+<a id="seigneur-vampire"></a>
+- **Seigneur Vampire** : \
+Engeance crée par la Domination, les Seigneurs Vampires sont les plus puissants Vampires répertoriés. Ils sont divisés en clan, en général un Seigneur Vampire dirige un clan, cependant des exceptions peuvent arrivés. \
+Liste des Seigneurs Vampires identifiés, classés par puissance ressentie  : Le Monarche Affranchie (1), Grand Chemin (2), Octavia (3 - Décédé), Déméter (4 - Décédé).
+
+<a id="lycan-spectral"></a>
+- **Lycan Spectral** : \
+Engeance guidant les Lycans, il fût abbatue une nuit de Sombreciel par les forces combinés des Vigiles, de la Main d'Argent et de l'Armée d'Épervine. Sa tête tranchée fût présentée à Sa Majesté Impériale Hierem Horatius, alors présent pour une visite de Bordeciel. \
+Bien qu'il soit dangereux, à l'instar de n'importe quel lycan, le Lycan Spectral se démarque par sa faculté à diriger ses semblables et ainsi créer de véritables attaques coordonnées.
+
+<a id="#maitre-vampire"></a>
+- **Maître Vampire** : \
+Est considéré Maître Vampire un vampire ayant vécu suffisamment longtemps pour atteindre l'apogée de la puissance vampirique, sans franchir la ligne du Seigneur Vampire. Ils sont en général les plus puissants vampires en dessous des Maîtres, et peuvent diriger des petits clans.
+
+<a id="#poule"></a>
+- **Poule Daedrique** : \
+Aperçue pour la première fois à la fin du mois de Vifazur, cette poule semble immortelle, est capable de sauter sur les poignées de portes afin de les ouvrir, et donc semble avoir un intellect supérieur à ses semblables. Lors de sa première apparition, elle était immortelle, faisant fi des attaques aussi bien à caractère physique qu'à caractère magique. Elle disparu sans laisser de traces, jusqu'au 19 Soirétoile, où elle réapparût, rendant fou un auxiliaire jusqu'alors porté disparu. \
+La victime sembla se comporter comme le protecteur de l'animal, la sacralisant, et parfois l'imita. Cependant, cette fois-ci, un mage destructeur pu en venir à bout, grâce à un sort de foudre. Du fait des effets sur l'auxiliaire et des goûts biens connus du Prince de la Folie, la principale piste serait que cette engeance soit issue des Îles Trémensides.
+
+<a id="#lycan"></a>
+- **Lycanthrope** : \
+Créatures issues de la corruption d'un Mortel par le Prince de la Chasse, les Lycanthropes, raccourcis en Lycans, sont des humanoïdes à mis chemin entre les créatures mortelles et les loups. Ceux-ci sont vulnérables à l'argent et au feu, ainsi la Main d'Argent se spécialise dans leur traque et leur mise à mort. \
+A noter que les cultistes de la Chasses peuvent se transformer et se détransformer à volonté en Lycans, mais que leurs vêtements sont détruits pendant le processus. \
+A noter qu'il ne faut jamais tenter de leur faire front sans équipement nécessaire et connaissances adaptées. \
+Ils se déplacent souvent en meute.
+
+<a id="#vampire"></a>
+- **Vampire** : \
+Créatures issues de la corruption d'un Mortel par le Prince de la Domination, les Vampires sont des humanoïdes naturellement douées dans l'art de la Magicka. Ils peuvent utiliser une sorte de magie sanguinaire propre à leur race, mais excellent également dans l'Illusion. Certains d'entre eux peuvent manier la magie de Destruction avec facilité. \
+Les vampires se regroupent généralement en clan, divisés en trois groupes : ceux servant le Prince de la Domination, ceux servant la Matronne Sanguinaire, ou ceux neutres. \
+La Matronne Sanguinaire est la première vampire de l'histoire, ancienne prêtresse aggressée par le Prince de la Domination. Elle a juré vengeance et ses suivants sont hostiles aux clans affiliés au Père des Vampires. Selon les sources, les clans la suivant seraient davantage portée vers la paix avec les mortels. Cependant, le Seigneur Vampire Déméter, hostile aux mortels, étaient bien un de ses suivants.
