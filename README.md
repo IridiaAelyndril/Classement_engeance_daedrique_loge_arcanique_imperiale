@@ -1,4 +1,6 @@
 # Classement des Engeances Daedriques par la Loge Arcanique Impériale
+
+##Classement littéral
 ---
 > Entendu que le présent classement fait office de guide afin de mieux connaître, appréhender et se prémunir contre les engeances Daedriques. \
 > Entendu que le premier réflexe de tout mortel normalement constitué d'un corps et d'un esprit en état de fonctionnement est **la fuite**. \
@@ -36,3 +38,15 @@
 |Vampire|Très Dangereux|Havreglace|Risque absolu|
 |Galopin|Dangereux|Multiples domaines|Risque majeur|
 |Atronach|Dangereux|Multiples domaines|Risque majeur|
+
+## Notes et observations
+- **Prince de la Domination **:
+Représente : Asservissement, Domination et Tyrannie, \
+Inspire les Tyrans, les bourreaux, les esclavagistes \
+Culte : Rites de marquage des victime au fer rouge, enchainent corps et volonté \
+
+- **Prince de la Destruction **:
+Représente :Destruction, Changement et Ambition \
+Rupture de l'ordre établi, \
+Inspire les chefs de guerres, usurpateurs et rebelles \
+Culte : Adeptes jurent de renoncer à la faiblesse, promettent conquêtes, \ 
