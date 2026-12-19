@@ -40,13 +40,13 @@
 |Atronach|Dangereux|Multiples domaines|Risque majeur|
 
 ## Notes et observations
-- **Prince de la Domination** :
+- **Prince de la Domination** : \
 Représente : Asservissement, Domination et Tyrannie, \
 Inspire les Tyrans, les bourreaux, les esclavagistes \
-Culte : Rites de marquage des victime au fer rouge, enchainent corps et volonté \
+Culte : Rites de marquage des victime au fer rouge, enchainent corps et volonté 
 
-- **Prince de la Destruction** :
+- **Prince de la Destruction** : \
 Représente :Destruction, Changement et Ambition \
 Rupture de l'ordre établi, \
 Inspire les chefs de guerres, usurpateurs et rebelles \
-Culte : Adeptes jurent de renoncer à la faiblesse, promettent conquêtes, \ 
+Culte : Adeptes jurent de renoncer à la faiblesse, promettent conquêtes,  
