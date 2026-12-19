@@ -203,5 +203,5 @@ Tous droits réservés. \
 
 <img width="437" height="571" alt="image" src="https://github.com/user-attachments/assets/3ddb494b-27f5-4f6e-843a-4d1c170d36f5" />
 
--# Garantie réalisée sans ingénierie Dwemer.
+#- Garantie réalisée sans ingénierie Dwemer.
 
