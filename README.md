@@ -1,9 +1,8 @@
 # Classement des Engeances Daedriques par la Loge Arcanique Impériale
 > Entendu que les informations ci-présentes sont issus de recherche à l'Arcaneum, du livre "Notes de Recherches : Les 16 Princes Daedriques" d'Iridia Tildee, alors Aelyndril, ainsi que d'observations personnelles.
 
-## Classement littéral
-
 ---
+## Classement littéral
 > Entendu que le présent classement fait office de guide afin de mieux connaître, appréhender et se prémunir contre les engeances Daedriques. \
 > Entendu que le premier réflexe de tout mortel normalement constitué d'un corps et d'un esprit en état de fonctionnement est **la fuite**. \
 > Entendu que le présent guide permet la compréhension du dît classement :
