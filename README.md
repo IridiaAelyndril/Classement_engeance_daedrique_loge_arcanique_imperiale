@@ -13,7 +13,7 @@
 ---
 |Dénomination|Classement|Domaine|Niveau de Risque|
 |---|---|---|---|
-|Prince de la Domination|Prince|Havreglace|Risque absolue|
+|[Prince de la Domination](#molag-bal)|Prince|Havreglace|Risque absolue|
 |Prince de la Destruction|Prince|Terres-Mortes|Risque absolue|
 |Prince de la Folie|Prince|Îles Trémensides|Risque absolue|
 |Prince du Crépuscule|Prince|Ombre de Lunes|Risque moyen|
@@ -40,6 +40,7 @@
 |Atronach|Dangereux|Multiples domaines|Risque majeur|
 
 ## Notes et observations
+<a id="molag-bal"></a>
 - **Prince de la Domination** : \
 Représente : Asservissement, Domination et Tyrannie, \
 Inspire les Tyrans, les bourreaux, les esclavagistes \
