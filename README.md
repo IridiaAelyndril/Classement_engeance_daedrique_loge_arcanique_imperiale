@@ -42,29 +42,29 @@
 <a id="molag-bal"></a>
 - **Prince de la Domination** : \
 Représente : Asservissement, Domination et Tyrannie, \
-Inspire les Tyrans, les bourreaux, les esclavagistes \
-Culte : Rites de marquage des victime au fer rouge, enchainent corps et volonté 
+Culte : Rites de marquage des victime au fer rouge, enchainent corps et volonté  \
+Inspire les Tyrans, les bourreaux, les esclavagistes
 
 <a id="merhunes-dagon"></a>
 - **Prince de la Destruction** : \
-Représente :Destruction, Changement et Ambition \
+Représente : Destruction, Changement et Ambition \
+Culte : Adeptes jurent de renoncer à la faiblesse, promettent conquêtes, \
 Rupture de l'ordre établi, \
-Inspire les chefs de guerres, usurpateurs et rebelles \
-Culte : Adeptes jurent de renoncer à la faiblesse, promettent conquêtes,
+Inspire les chefs de guerres, usurpateurs et rebelles
 
 <a id="sheogorath"></a>
 - **Prince de la Folie** : \
-Représente :Folie (caprice, contradiction, absurdité, inspiration soudaine, jubilation délirante, destruction sans raison) \
+Représente : Folie (caprice, contradiction, absurdité, inspiration soudaine, jubilation délirante, destruction sans raison) \
 Impossible à prévoir, ne suit aucune logique. \
-Culte :impossibles à prévoir. \
+Culte : impossibles à prévoir. \
 Manifestations impossibles à prévoir. \
 Semble apprécier les fromages et les poules.
 
 <a id="azura"></a>
 - **Prince du Crépuscule** : \
-Représente :Crepuscule, Prophétie, Mystères du Destin \
+Représente : Crepuscule, Prophétie, Mystères du Destin \
+Culte : Prières à l'aurore et au crépuscule \
 Accorde les visions aux prophètes et oracles \
-Culte :Prières à l'aurore et au crépuscule \
 Manifestations en songe
 
 <a id="boethia"></a>
@@ -77,73 +77,74 @@ Inspiration des rebelles et traitres, disciples se dissimulent et frappent en tr
 <a id="vil-clavicus"></a>
 - **Prince des Contrats** : \
 Représente :Marchés, Promesses et Tromperies \
-Ne crée pas le désir mais s'en nourrit, en proposant. \
-Apparaît entouré de chiens noirs \
 Culte :On grave son sceau pour les pactes. \
+Ne crée pas le désir mais s'en nourrit, en proposant. \
+Apparaît entouré de chiens noirs
 
 <a id="hermaus-mora"></a>
 - **Prince des Savoirs Interdits** : \
-Représente :Savoirs interdits, vérité que nul ne doit connaître. \ 
+Représente : Savoirs interdits, vérité que nul ne doit connaître. \
+Culte : cultistes cherchent fragments de savoirs interdits \
 Ressemble à une abîme d'yeux et de tentacules. \
-Inspire érudits, archivistes, chercheurs en tout genre \
-Culte :cultistes cherchent fragments de savoirs interdits
+Inspire érudits, archivistes, chercheurs en tout genre
 
 <a id="hircine"></a>
 - **Prince de la Chasse** : \
-Représente :Chasse, Poursuite, Proie \
-Inspire chasseurs, pisteurs, etc... \
-Culte :chasses symboliques, sous pleine lune souvent, offrande des prises, épreuves de poursuite \
+Représente : Chasse, Poursuite, Proie \
+Culte : chasses symboliques, sous pleine lune souvent, offrande des prises, épreuves de poursuite \
+Inspire chasseurs, pisteurs, etc...
+
 
 <a id="malacath"></a>
 - **Prince des Parias** : \
 Liés aux traditions orsimers \
-Culte :par serments, épreuves de douleurs, et destruction de l'oppression \
+Culte : par serments, épreuves de douleurs, et destruction de l'oppression
 
 <a id="mephala"></a>
 - **Prince des Meurtres** : \
-Représente :Secrets, Meurtres et Toiles
+Représente : Secrets, Meurtres et Toiles \
+Culte : Rituels dans l'obscurité, sans témoins et serments murmurés \
 Meurtre silencieux, art de la duperie et vérités cachées
-Culte :Rituels dans l'obscurité, sans témoins et serments murmurés
 
 <a id="namira"></a>
 - **Prince de la Putréfaction** : \
-Représente :Déchéance, Putréfaction, Vide, Répulsion, Ruine
-Influence les Parias, infâmes et oubliés
+Représente : Déchéance, Putréfaction, Vide, Répulsion, Ruine \
+Culte : offrandes d'aliments en décomposition, de chair gâtés et d'insecte. \
+Influence les Parias, infâmes et oubliés \
 Attire les marginaux et impures, offre corruption
-Culte :offrandes d'aliments en décomposition, de chair gâtés et d'insecte.
 
 <a id="nocturne"></a>
 - **Prince de la Nuit** : \
-Représente :Nuit, Ténèbres, Chance
-Gardienne des secrets et des passages invisibles
-Ni bonne ni mauvaise : implacable avec ceux qui suivent chemin silencieux
+Représente : Nuit, Ténèbres, Chance \
+Culte : veillées silencieuses avec  offrandes de plumes de corbeaux et bijoux \
+Gardienne des secrets et des passages invisibles \
+Ni bonne ni mauvaise : implacable avec ceux qui suivent chemin silencieux \
 Inspire les voleurs et les contrebandiers
-Culte :veillées silencieuses avec  offrandes de plumes de corbeaux et bijoux
 
 <a id="periyte"></a>
 - **Prince de la Pestilence** : \
-Représente :Tâches, Pestilence, Ordre Inférieur, Maladies, Miasmes, Charges infimes.
-Demande disciplines des rangs inférieurs et obéissances sans orgueils
-Suscite les épidémies 
-Culte :offrande de Herbes amères, pus, os rongés, étoffes souillées, sang coagulés.
-Fidèles entretiennent foyer de pestes, préparent ongues et fioles contagieuses.
+Représente : Tâches, Pestilence, Ordre Inférieur, Maladies, Miasmes, Charges infimes. \
+Culte : offrande de Herbes amères, pus, os rongés, étoffes souillées, sang coagulés. \
+Demande disciplines des rangs inférieurs et obéissances sans orgueils \
+Suscite les épidémies  \
+Fidèles entretiennent foyer de pestes, préparent ongues et fioles contagieuses. \
 Charité envers les plus faibles.
 
 <a id="sanghin"></a>
 - **Prince de la Débauche** : \
-Représente :Débauches, plaisirs défendus, plaisirs charnels, excès, appétit sans frein.
+Représente : Débauches, plaisirs défendus, plaisirs charnels, excès, appétit sans frein. \
+Culte : Honoré par banquets, orgies, offrandes de vin, parfaits et tout objet luxueux. \
 Inspire les cœurs faibles et les âmes insatisfaites.
-Culte :Honoré par banquets, orgies, offrandes de vin, parfaits et tout objet luxueux.
 
 <a id="vaermina"></a>
 - **Prince des Cauchemars** : \
-Représente :Songes, Cauchemars, Mauvais présages
+Représente : Songes, Cauchemars, Mauvais présages \
+Culte : Offrande de pavot, d'opium.  \
 Ronge le sommeil et la paix onirique de chacun.
-Culte :Offrande de pavot, d'opium.
 
 <a id="meridia"></a>
 - **Prince de la Lumière** : \
-Représente :Energies vivantes et Lumière infinie, 
-Vitalité, croissance, clareté
+Représente : Energies vivantes et Lumière infinie, \
+Culte : Offrande de cristaux, perles, lait, fleurs blanches. \
+Vitalité, croissance, clareté \
 Inspire vigueur, croissance, santé à ses vassaux
-Culte :Offrande de cristaux, perles, lait, fleurs blanches.
