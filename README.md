@@ -1,6 +1,8 @@
 # Classement des Engeances Daedriques par la Loge Arcanique Impériale
 > Entendu que les informations ci-présentes sont issus de recherche à l'Arcaneum, du livre "Notes de Recherches : Les 16 Princes Daedriques" d'Iridia Tildee, alors Aelyndril, ainsi que d'observations personnelles.
+
 ##Classement littéral
+
 ---
 > Entendu que le présent classement fait office de guide afin de mieux connaître, appréhender et se prémunir contre les engeances Daedriques. \
 > Entendu que le premier réflexe de tout mortel normalement constitué d'un corps et d'un esprit en état de fonctionnement est **la fuite**. \
@@ -39,6 +41,7 @@
 |Atronach|Dangereux|Multiples domaines|Risque majeur|
 
 ## Notes et observations
+
 <a id="molag-bal"></a>
 - **Prince de la Domination** : \
 Représente : Asservissement, Domination et Tyrannie, \
