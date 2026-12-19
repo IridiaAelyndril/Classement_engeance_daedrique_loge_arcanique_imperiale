@@ -195,3 +195,13 @@ Ils se déplacent souvent en meute.
 Créatures issues de la corruption d'un Mortel par le Prince de la Domination, les Vampires sont des humanoïdes naturellement douées dans l'art de la Magicka. Ils peuvent utiliser une sorte de magie sanguinaire propre à leur race, mais excellent également dans l'Illusion. Certains d'entre eux peuvent manier la magie de Destruction avec facilité. \
 Les vampires se regroupent généralement en clan, divisés en trois groupes : ceux servant le Prince de la Domination, ceux servant la Matronne Sanguinaire, ou ceux neutres. \
 La Matronne Sanguinaire est la première vampire de l'histoire, ancienne prêtresse aggressée par le Prince de la Domination. Elle a juré vengeance et ses suivants sont hostiles aux clans affiliés au Père des Vampires. Selon les sources, les clans la suivant seraient davantage portée vers la paix avec les mortels. Cependant, le Seigneur Vampire Déméter, hostile aux mortels, étaient bien un de ses suivants.
+
+---
+
+Réalisée par Iridia Tildee, Anciennement Première Érudite Impériale, sous le sceau de la Loge Arcanique Impériale. \
+Tous droits réservés. \
+
+<img width="437" height="571" alt="image" src="https://github.com/user-attachments/assets/3ddb494b-27f5-4f6e-843a-4d1c170d36f5" />
+
+-# Garantie réalisée sans ingénierie Dwemer.
+
