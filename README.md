@@ -1,4 +1,4 @@
-<img width="496" height="103" alt="image" src="https://github.com/user-attachments/assets/6f84674b-9f62-4c19-a887-544287aa1422" /># Classement des Engeances Daedriques par la Loge Arcanique Impériale
+# Classement des Engeances Daedriques par la Loge Arcanique Impériale
 ---
 > Entendu que le présent classement fait office de guide afin de mieux connaître, appréhender et se prémunir contre les engeances Daedriques.
 > Entendu que le premier réflexe de tout mortel normalement constitué d'un corps et d'un esprit en état de fonctionnement est **la fuite**.
@@ -9,7 +9,8 @@
 > Domaine : Domaine d'Oblivion d'origine des capacités ou de l'engance estimée
 > Niveau de Risque : Agressivité vis-à-vis du Plan Mortel et des races y habitant, risque d'attaque.
 ---
-|**Dénomination**|**Classement**|**Domaine**|**Niveau de Risque**|
+|Dénomination|Classement|Domaine|Niveau de Risque|
+|---|---|---|---|
 |Prince de la Domination|Prince|Havreglace|Risque absolue|
 |Prince de la Destruction|Prince|Terres-Mortes|Risque absolue|
 |Prince de la Folie|Prince|Îles Trémensides|Risque absolue|
@@ -27,7 +28,6 @@
 |Prince des Cauchemars|Prince|Le Bourbier|Risque absolue|
 |Prince de la Folie|Prince|Îles Trémensides|Risque absolue|
 |Prince de la Lumière|Prince|Chambres Colorés|Risque moyen|
----
 |Maître Vampire|Absolument Dangereux|Havreglace|Risque absolu|
 |Lycan Spectral|Absolument Dangereux|Terrains de Chasse|Risque absolu|
 |Seigneur Vampire|Hautement Dangereux|Havreglace|Risque absolu|
