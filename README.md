@@ -4,9 +4,9 @@
 > Entendu que le premier réflexe de tout mortel normalement constitué d'un corps et d'un esprit en état de fonctionnement est **la fuite**.
 > Entendu que le présent guide permet la compréhension du dît classement :
 > 
-> Dénomination : Appelation commune à utiliser.
-> Classement : Niveau de puissance observé
-> Domaine : Domaine d'Oblivion d'origine des capacités ou de l'engance estimée
+> Dénomination : Appelation commune à utiliser.\
+> Classement : Niveau de puissance observé. \
+> Domaine : Domaine d'Oblivion d'origine des capacités ou de l'engance estimée. \
 > Niveau de Risque : Agressivité vis-à-vis du Plan Mortel et des races y habitant, risque d'attaque.
 ---
 |Dénomination|Classement|Domaine|Niveau de Risque|
