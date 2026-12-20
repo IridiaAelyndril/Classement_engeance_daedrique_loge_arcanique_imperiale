@@ -41,7 +41,7 @@
 
 ## Notes et observations
 ### Les Princes Daedras
-> Entendu que les Princes Daedras sont les enfants du sang versés de Padomai, ceux qui refusèrent Nirn, créèrent Oblivion par jalousie, et sont capables de créer des engeances Daedriques. Ainsi sont définis ceux qu'on appelle les Princes. \
+> Entendu que les Princes Daedras sont les enfants du sang versés de Padomai, ceux qui refusèrent Nirn, créèrent Oblivion par jalousie, et sont capables de créer des engeances Daedriques. Ainsi sont définis ceux qu'on appelle les Princes. 
 
 <a id="molag-bal"></a>
 - **Prince de la Domination** : \
