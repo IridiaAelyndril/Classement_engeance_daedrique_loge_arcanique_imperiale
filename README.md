@@ -199,7 +199,35 @@ La Matronne Sanguinaire est la première vampire de l'histoire, ancienne prêtre
 ---
 
 ### Personnalités liées à l'occulte
-> Entendu que les personnalités liées à l'occulte 
+> Entendu que les personnalités liées à l'occulte regroupent toute engeance mortelle, daedrique ou cultiste liée aux forces d'Oblivion ayant marquée notre Mundus.
+
+- **Octavia** : \
+Seigneure vampire de haut rang, s'est particulièrement illustrée par sa cruauté envers ses cibles. \
+Affiliation reconnue au Prince de la Domination. \
+Dirigeait un réseau de cultistes et de vampires s'infiltrant dans moultes organisations, jusqu'aux instances impériales. \
+Avait divisée son âme en plusieurs fragments afin d'assurer sa survie. Son dernier fragment fût détruit lors d'une opération du Penitus, menant à sa disparition définitive.
+
+- **Déméter** : \
+Seigneur vampire de haut rang, considéré comme "le frère d'Octavia". \
+S'est d'abord illustré par son désir de cohabitation avec les mortels, mais à cependant déclencher plusieurs conflits vers la fin de sa vie. Au vue de ses idéologies, semblait correspondre à un Vampire suivant la Matronne Sanglante, mais ses derniers instants font douter les érudits. \
+Fût exécuter suite à une opération du Penitus.
+
+- **Grand Chemin** : \
+Seigneur vampire de très haut rang, apparut suite aux disparitions de Déméter et Octavia. \
+Semblait psychologiquement instable, demandant à se faire tuer aux passants. \
+Ne semblait pas hostile aux races mortels. \
+Semblait posséder plusieurs identités, selon les témoignages, allant jusqu'à émettre l'hypothèse de l'existence de plusieurs 'Grand Chemin". \
+A été asservi par la magie de l'Ancien.
+
+- **L'Ancien** : \
+Surnommé l'Ancien par la Loge, le Monarque Affranchi par la plupart de la plèbe. Seigneur vampire du plus haut rang. \
+Serait né avant ou pendant la Première Ere. Serait émergé d'un profond sommeil, en témoigne sa non connaissance des sujets basiques de notre société. \
+Semble être à la tête d'une organisation de grande ampleure. Capture des civils, leur propose immortalité et puissance. \
+Serait le géniteur de Grand Chemin. L'a asservi en usant de magicka.
+
+- **Le Prophète** : \
+Serviteur de l'Ancien. Selon les témoignages, serait bien plus cruel et impatient que son maître.
+
 
 Réalisée par Iridia Tildee, Anciennement Première Érudite Impériale, sous le sceau de la Loge Arcanique Impériale. \
 Tous droits réservés. 
