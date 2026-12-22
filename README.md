@@ -198,6 +198,9 @@ La Matronne Sanguinaire est la première vampire de l'histoire, ancienne prêtre
 
 ---
 
+### Personnalités liées à l'occulte
+> Entendu que les personnalités liées à l'occulte 
+
 Réalisée par Iridia Tildee, Anciennement Première Érudite Impériale, sous le sceau de la Loge Arcanique Impériale. \
 Tous droits réservés. 
 
