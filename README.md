@@ -198,8 +198,8 @@ La Matronne Sanguinaire est la première vampire de l'histoire, ancienne prêtre
 
 ---
 
-### Personnalités liées à l'occulte
-> Entendu que les personnalités liées à l'occulte regroupent toute engeance mortelle, daedrique ou cultiste liée aux forces d'Oblivion ayant marquée notre Mundus.
+### Occultistes
+> Entendu que les occultistes regroupent toute engeance mortelle, daedrique ou cultiste liée aux forces d'Oblivion ayant marquée notre Mundus. Ainsi sont définis ceux qu'on appelle Occultistes.
 
 - **Octavia** : \
 Seigneure vampire de haut rang, s'est particulièrement illustrée par sa cruauté envers ses cibles. \
