@@ -226,8 +226,10 @@ Semble être à la tête d'une organisation de grande ampleure. Capture des civi
 Serait le géniteur de Grand Chemin. L'a asservi en usant de magicka.
 
 - **Le Prophète** : \
-Serviteur de l'Ancien. Selon les témoignages, serait bien plus cruel et impatient que son maître. Dunmer pâle, cheveux en queue de cheval. Parcourt Bordeciel afin d'apporter la voix de son maître, demandant aux autorités locales si ils seront avec eux, contre eux, ou neutres.
+Seigneur vampire serviteur de l'Ancien. Selon les témoignages, serait bien plus cruel et impatient que son maître. Dunmer pâle, cheveux en queue de cheval. Parcourt Bordeciel afin d'apporter la voix de son maître, demandant aux autorités locales si ils seront avec eux, contre eux, ou neutres.
 
+- **Aolous** : \
+Seigneur vampire serviteur de l'Ancien s'occupant des recrutements de leur organisation.
 
 Réalisée par Iridia Tildee, Anciennement Première Érudite Impériale, sous le sceau de la Loge Arcanique Impériale. \
 Tous droits réservés. 
